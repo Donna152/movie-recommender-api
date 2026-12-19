@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movie Recommender</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>🎬 Movie Recommender</h1>
+  <p>Pick a movie and get 12 similar ones, re-ranked by popularity and rating.</p>
+</header>
+
+<form class="search" id="form" autocomplete="off">
+  <input id="q" placeholder="Type a movie, e.g. Avatar" aria-label="Movie title" maxlength="200">
+  <button id="btn" type="submit">Recommend</button>
+  <div class="suggest" id="suggest" hidden></div>
+</form>
+<div class="status" id="status"></div>
+<div class="grid" id="grid"></div>
+
+<footer>Movie data and posters from <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>.
+  This product uses the TMDB API but is not endorsed or certified by TMDB. · <a href="/docs">API docs</a></footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

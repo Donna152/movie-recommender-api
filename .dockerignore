@@ -1,0 +1,11 @@
+.env
+.git
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+Images/
+*.ipynb
+.ipynb_checkpoints/
+datasets/
+*.csv

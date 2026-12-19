@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    image: movie-recommender-api
+    container_name: movie-recommender
+    ports:
+      - "80:8000"            # open http://<server-ip> (port 80) -> container port 8000
+    env_file:
+      - .env                 # holds TMDB_API_KEY (never committed)
+    restart: unless-stopped

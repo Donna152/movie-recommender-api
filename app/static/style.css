@@ -1,0 +1,25 @@
+/* Movie Recommender: black theme */
+:root { --bg:#000000; --card:#111111; --line:#262626; --text:#e8eaed; --muted:#9aa0a6; --accent:#e50914; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); }
+header { padding:28px 24px 8px; max-width:1200px; margin:auto; }
+h1 { margin:0; font-size:28px; }
+header p { color:var(--muted); margin:6px 0 0; }
+.search { max-width:1200px; margin:18px auto; padding:0 24px; display:flex; gap:10px; position:relative; }
+input { flex:1; padding:13px 14px; font-size:16px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--text); }
+input:focus { outline:2px solid var(--accent); border-color:transparent; }
+button { padding:13px 22px; font-size:16px; font-weight:600; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
+button:disabled { opacity:.6; cursor:wait; }
+.suggest { position:absolute; top:52px; left:24px; right:140px; background:var(--card); border:1px solid var(--line); border-radius:10px; z-index:5; overflow:hidden; }
+.suggest div { padding:10px 14px; cursor:pointer; }
+.suggest div:hover { background:#1c1c1c; }
+.status { max-width:1200px; margin:0 auto; padding:0 24px; color:var(--muted); min-height:22px; }
+.grid { max-width:1200px; margin:8px auto 40px; padding:0 24px; display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:18px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.poster { width:100%; aspect-ratio:2/3; object-fit:cover; display:block; background:#1a1a1a; }
+.noposter { width:100%; aspect-ratio:2/3; display:flex; align-items:center; justify-content:center; color:var(--muted); background:#1a1a1a; font-size:13px; padding:10px; text-align:center; }
+.info { padding:10px 12px 12px; }
+.title { font-weight:600; font-size:14px; line-height:1.3; }
+.meta { color:var(--muted); font-size:12px; margin-top:4px; }
+footer { text-align:center; color:var(--muted); font-size:12px; padding:20px; }
+a { color:var(--muted); }
