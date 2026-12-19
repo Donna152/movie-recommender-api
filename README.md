@@ -3,7 +3,7 @@
 A content-based movie recommender built on the **TMDB 5000** dataset, served as a **FastAPI** web app, packaged with **Docker** and deployed on **AWS EC2**.
 Pick a movie and get 12 similar movies, re-ranked so that the more popular and better-rated ones come first, with posters from the TMDB API.
 
-**🔗 Live demo:** `http://<your-ec2-public-ip>` *(add your link after deployment)*
+**🔗 Live demo:** [http://3.123.23.229](http://3.123.23.229)
 
 ---
 
